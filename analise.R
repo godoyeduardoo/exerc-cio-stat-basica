@@ -12,3 +12,4 @@ x <- "Joana"
 y <- c(1:4)
 
 z <- c("Eunice", "Tible", "Rogério")
+
